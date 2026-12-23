@@ -1,4 +1,4 @@
-\# 🐍 Snakepy Game
+# 🐍 Snakepy Game
 
 A simple and classic Snake game developed in **Python** using **Pygame**.
 
@@ -25,7 +25,7 @@ Snakepy Game is a small project inspired by the classic Snake arcade game. The o
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/PedroA08/Snakepy-Game
    ```
 
 2. Navigate to the project folder:
@@ -43,12 +43,12 @@ Snakepy Game is a small project inspired by the classic Snake arcade game. The o
 4. Run the game:
 
    ```bash
-   python main.py
+   python src/snake_game.py
    ```
 
 ## 📸 Screenshots
 
-Coming soon!
+<img width="576" height="612" alt="image" src="https://github.com/user-attachments/assets/d7966227-781c-4466-8934-037a92d51978" />
 
 ## 📚 Purpose
 
