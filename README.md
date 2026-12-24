@@ -2,7 +2,7 @@
 
 A simple and classic Snake game developed in **Python** using **Pygame**.
 
-Eat, grow, avoid collisions, and try to beat your high score! 
+Eat, grow, avoid collisions, and try to beat your high score!
 
 ## 🎮 About the Game
 
